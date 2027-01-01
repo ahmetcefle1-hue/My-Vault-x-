@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import http from 'node:http';
-import { cfg, ROOT, openDb, HttpError } from './lib/core.js';
+imporimport { cfg, ROOT, openDb, HttpError } from './lib/core.js';
 import { restoreDb, syncSoon, flushDb, store } from './lib/storage.js';
 
 await restoreDb();
